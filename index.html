@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>English Janala | Best Platform for Learning English</title>
+    <link rel="stylesheet" href="./style/style.css">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="navbar bg-blue-100 shadow-sm px-4 md:px-10">
+            <div class="navbar-start">
+                <div class="dropdown">
+                    <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+                        </svg>
+                    </div>
+                    <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52">
+                        <li><a><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
+                        <li><a><i class="fa-solid fa-book-open"></i> Learn</a></li>
+                        <li><a><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+                    </ul>
+                </div>
+                <div class="flex items-center gap-2">
+                    <img class="w-8" src="./assets/logo.png" alt="Logo">
+                    <a class="text-xl font-bold italic"><span class="text-blue-500">English</span>জানালা</a>
+                </div>
+            </div>
+            
+            <div class="navbar-end hidden lg:flex gap-4">
+                <a class="btn btn-soft btn-primary btn-sm"><i class="fa-solid fa-circle-question"></i>FAQ</a>
+                <a class="btn btn-soft btn-primary btn-sm"><i class="fa-solid fa-book-open"></i> Learn</a>
+                <a class="btn btn-soft btn-primary btn-sm"><i class="fa-solid fa-right-from-bracket"></i>Logout</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="w-11/12 mx-auto py-10">
+            <div class="flex flex-col-reverse lg:flex-row items-center gap-10">
+                <div class="flex-1 text-center lg:text-left">
+                    <h1 class="font-bold text-3xl md:text-5xl mb-4">
+                        <span class="text-blue-400">English</span> is Easy!!
+                    </h1>
+                    <p class="text-gray-600 mb-6 max-w-lg mx-auto lg:mx-0">
+                        আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আমাদের Interactive Lessons আপনাকে নিয়ে যাবে অন্য একটি Level এ।
+                    </p>
+                    <div class="flex flex-col gap-4 max-w-xs mx-auto lg:mx-0">
+                        <input type="text" class="input input-bordered w-full" placeholder="Enter Your Name" />
+                        <input type="password" class="input input-bordered w-full" placeholder="Enter Your Password" />
+                        <button class="btn btn-primary w-full">Get Started</button>
+                    </div>
+                </div>
+                <div class="flex-1 w-full max-w-md lg:max-w-full">
+                    <img class="w-full h-auto" src="./assets/hero-student.png" alt="Hero Student">
+                </div>
+            </div>
+        </section>
+
+        <section id="lesson-section" class="py-10">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-8">
+                <span class="text-sky-400">Let's</span> Learn Vocabulary
+            </h2>
+            <div id="level-conteiner" class="flex gap-4 flex-wrap justify-center px-4"></div>
+        </section>
+
+        <section id="details-section" class="bg-gray-100 p-6 md:p-10 my-10 w-11/12 m-auto rounded-lg">
+            <div id="level-details-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="text-center bg-blue-50 col-span-full rounded-xl py-12 px-4 space-y-4">
+                    <p class="text-lg font-medium text-gray-500">আপনি এখনো কোনো Lesson সিলেক্ট করেননি</p>
+                    <h2 class="text-3xl font-bold text-gray-800">একটি Lesson সিলেক্ট করুন।</h2>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="./script/index.js"></script>
+</body>
+</html>
